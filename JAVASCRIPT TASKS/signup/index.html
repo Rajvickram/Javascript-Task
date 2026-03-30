@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <form id="myform">
+            <h2>Sign Up</h2>
+            <label>Enter your name:</label>
+            <input type="text" id="fullname" placeholder="full name">
+            
+            <div id="fname-error" class="alert">
+        </div>
+        <label>Enter your email:</label>
+            <input type="email" id="email" placeholder="email">
+            <div id="email-error"  class="alert">
+        </div>
+        <label>Enter your age:</label>
+        <input type="number" id="age" placeholder="age">
+            <div id="age-error" class="alert">
+        </div>
+        <label>Enter your gender:</label>
+        <input type="radio" name="gender" value="male" id="male" >
+        <label for="male">male</label>
+        <input type="radio" name="gender" value="female" id="female" >
+        <label for="female">Female</label>
+         <div id="gender-error" class="alert"></div>
+         <label>Enter your interest:</label>
+         <select id="interest" name="select a course">
+            <option value="">--select a coourse--</option>
+          <option value="reading books">Reading books</option>
+          <option value="playing cricket">playing cricket</option>
+          <option value="Watching Tv">Watching tv</option>
+         </select><div id="interest-error" class="alert"></div>
+         <button type="submit" id="submit">submit</button>
+          </form>
+        </div>
+</body>
+</html>

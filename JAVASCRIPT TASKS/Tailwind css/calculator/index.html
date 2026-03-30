@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script></head>
+    <body>
+<div class="m-4 bg-green-600 max-w-fit pt-2 rounded-lg shadow-2xl shadow-green-800">
+    <input class=" w-74 m-3 h-15 border-2 border-solid border-white rounded-md shadow-2xl bg-white text-xl " placeholder="0">
+
+        <div class="grid grid-rows-5 grid-cols-4 gap-2 h-110 w-80 border-2 border-green-600 border-solid p-2 text-xl font-semibold">
+            
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay(')')">)</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay('(')">(</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="clearLastElement()">CE</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="clearDisplay()">C</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay('7')">7</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay('8')">8</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay('9')">9</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay('/')">/</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay('4')">4</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay('5')">5</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay('6')">6</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay('*')">*</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay('1')">1</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay('2')">2</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay('3')">3</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay('-')">-</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay('0')">0</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay('.')">.</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="calculateResult('=')">=</button>
+            <button class="border-2 border-white border-solid bg-white rounded-md w-17 shadow-xl cursor-pointer"  onclick="appendToDisplay('+')">+</button>
+        </div>
+        </div>
+
+        <script>
+            function name(params) {
+                console.log(params);
+                
+            }
+        </script>
+
+    </body>
+    <script src="script.js"></script>
+</html>

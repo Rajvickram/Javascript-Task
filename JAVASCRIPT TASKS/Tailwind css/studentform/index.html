@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-slate-200">
+    <div class="w-80 h-100 bg-white flex flex-col border-2 border-solid rounded-md shadow-2xl mx-auto my-auto 
+    absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2  p-6">
+    
+        <h2 class="text-center p-2" >Student Register Form</h2>
+        
+        <form class="flex flex-col items-center" >
+            
+            <input type="text" id="firstName" placeholder="First Name" class="w-70 h-8 my-3 border border-2 border-solid border-black rounded-md" >
+            <div id="firstName-error" class="alert"></div>
+
+            <input type="email" id="email" placeholder="Email" class="w-70 h-8 my-3 border border-2 border-solid border-black rounded-md">
+            <div id="email-error" class="alert"></div>
+
+            <input type="tel" id="phone" placeholder="Phone Number" class="w-70 h-8 my-3 border border-2 border-solid border-black rounded-md">
+            <div id="phone-error" class="alert"></div>
+
+            <input type="date" id="dob" placeholder="Date of Birth" class="w-70 h-8 my-3 border border-2 border-solid border-black rounded-md">
+            <div id="dob-error" class="alert"></div>
+
+            <select id="course" class="w-60 h-8 my-4 border border-2 border-solid border-black rounded-md">
+                <option value="">-- Select a Course --</option>
+                <option value="MBA">MBA</option>
+                <option value="MCA">MCA</option>
+                <option value="MSc">MSc</option>
+                <option value="MA">MA</option>
+            </select>
+            <div id="course-error" class="alert"></div>
+
+            <button type="submit" class="w-70 h-8  bg-green-600 text-white border border-2 border-solid border-black rounded-md">Submit</button>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

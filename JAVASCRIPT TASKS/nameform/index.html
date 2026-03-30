@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NameForm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form">
+      
+    <form id="nameform">
+        <h2>NAME FORM</h2>
+            <label>Full Name</label>
+            <input type="text" id="fullname" placeholder="Enter your name";>
+            <div id="fullname-error" class="alert"></div>
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter your email";>
+            <div id="email-error" class="alert"></div>
+            <label>Birth date</label>
+            <input type="date" id="dob" placeholder="Enter your date of birth";>
+            <div id="dob-error" class="alert"></div>
+            <label>Gender</label>
+            <select id="gender" name="gender">
+                <option value="">--Select-- </option>
+                <option id="male">Male</option>
+                <option id="female">Female</option>
+                
+            </select>
+            <div id="gender-error" class="alert"></div>
+            
+            <button id="submit">submit</button>
+        </form>
+    </div>
+            <script src=script.js></script>
+        </body>
+</html>

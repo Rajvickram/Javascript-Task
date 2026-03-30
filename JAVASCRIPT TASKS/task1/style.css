@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;400&display=swap');
+*
+{
+    box-sizing: border-box;
+}
+body
+{
+      background-image: url('lion.jpg'); /* Replace 'your-image.jpg' with your image URL or file path */
+      background-size: cover; /* Ensures the image covers the entire screen */
+      background-position: center; /* Centers the image */
+      background-repeat: no-repeat; /* Prevents the image from repeating */
+      font-family: 'poppins',sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow: hidden;
+      margin: 0;
+  }
+
+.btn
+{
+    background-color: #ffffff;
+    color: rebeccapurple;
+    font-family: 'inherit';
+    font-weight: bold;
+    padding: 1rem;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+.btn:active
+{
+transform:scale(0.98);
+}
+#toasts {
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  z-index: 1000;
+  }
+  
+  .toast {
+    background-color: #fff;
+    border-radius: 5px;
+    padding: 1rem 2rem;
+    margin: 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    opacity: 0.9;
+    animation: fadein 0.5s, fadeout 0.5s 2.5s;
+  }
+  
+  .toast.info {
+    color: rebeccapurple;
+  }
+  
+  .toast.success {
+    color: green;
+  }
+  
+  .toast.error {
+    color: red;
+  }
+  @keyframes fadein {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 0.9;
+    }
+}
+
+@keyframes fadeout {
+    from {
+        opacity: 0.9;
+    }
+    to {
+        opacity: 0;
+    }
+}

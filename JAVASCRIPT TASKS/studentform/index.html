@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Student Register Form</h2>
+        <form id="myForm">
+            <input type="text" id="firstName" placeholder="First Name">
+            <div id="firstName-error" class="alert"></div>
+
+            <input type="email" id="email" placeholder="Email">
+            <div id="email-error" class="alert"></div>
+
+            <input type="tel" id="phone" placeholder="Phone Number">
+            <div id="phone-error" class="alert"></div>
+
+            <input type="date" id="dob" placeholder="Date of Birth">
+            <div id="dob-error" class="alert"></div>
+
+            <select id="course">
+                <option value="">-- Select a Course --</option>
+                <option value="MBA">MBA</option>
+                <option value="MCA">MCA</option>
+                <option value="MSc">MSc</option>
+                <option value="MA">MA</option>
+            </select>
+            <div id="course-error" class="alert"></div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

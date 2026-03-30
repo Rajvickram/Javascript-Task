@@ -1,0 +1,15 @@
+body
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    height: 100vh;
+
+}
+.rectangle
+{
+    background-color: red;
+    width: 200px;
+    height: 200px;
+}
